@@ -1,2 +1,3 @@
-# smart-music-streaming-mkwm
-Automated issue comment bot repository
+# Smart Music Streaming Mkwm
+
+Automated issue comment bot repository.
